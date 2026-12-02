@@ -45,13 +45,4 @@ Estudiante de **Ingeniería en Gestión y Desarrollo de Software** (11.º cuatri
 
 ---
 
-### 📊 Actividad en GitHub
-
-<div align="center">
-
-![Estadísticas de AlexisGzg](https://github-readme-stats.vercel.app/api?username=AlexisGzg&show_icons=true&theme=tokyonight&hide_border=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=AlexisGzg&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
 > 🦛 *Fun fact:* Código limpio, café cargado y respeto absoluto a los hipopótamos con goggles y a los capibaras.
